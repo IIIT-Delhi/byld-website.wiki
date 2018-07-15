@@ -33,4 +33,35 @@ If you're a member and want to showcase your own projects, you can create your o
 Coming Soon! We're missing some features right now and we need to put some guidlines in place. You can follow the discussion which has happened on this already here: in https://github.com/IIIT-Delhi/byld-website/pull/24
 
 ## Pushing Changes
+Once you've made changes, you'd want them to get reflected !
+That's exactly why you're here for. So in order for that to happen, you need to make a [commit](https://git-scm.com/docs/git-commit) in a personal [fork](https://help.github.com/articles/fork-a-repo/) of this repository, and then make a pull request from your fork to this repository's master branch. We'll step through all this in a while, but first some **important** rules (if you didn't understand any of the above, [here](https://guides.github.com/introduction/git-handbook/) is a short git tutorial, and if still stuck, don't hesitate to ask :wink: ):  
 
+* Please keep the changes as short as possible. This keeps the `git diff` clean and you'll get a review faster.  
+* All pull requests need to come from a separate branch. Under no circumstance shall a PR made from master branch of your fork to master branch of this repository will be merged. 
+* The pull request will be subject to the scrutiny of a continuous integration - [Travis](https://travis-ci.org/), which will build the project. Also once a pull request is made, you will see a deploy preview of your changes via [netlify](https://www.netlify.com/), link will be in the PR's status section (at the bottom in the conversation tab), to help you visualise the changed you've made.  
+* All pull requests must pass all status checks and have at-least one approving review. Only then the pull request can be merged.
+* Please keep the commit history clean - No merge commits, do a rebase if you have to.
+* Once all the above is satisfied, some admin will come and merge your PR. After getting merged to the master branch, you can see the changes reflected on the actual website shortly, automatically !
+
+Alright, so now let's go through a sample of git commands to make your pull request:  
+
+#### Step 0: [Fork](https://guides.github.com/activities/forking/) this repository using the fork button and then [clone](https://help.github.com/articles/cloning-a-repository/) the forked repository it. (Skip if already done)
+Also add this repository as an upstream remote.
+```
+git clone <your fork link here>
+git remote add upstream https://github.com/IIIT-Delhi/byld-website.git
+```
+#### Step 1: Navigate to the cloned repo   
+        cd byld-website
+#####    Checkout to master using and ensure in sync  
+        git checkout master && git pull upstream master --rebase
+#####    Checkout a new branch for your changes  
+        git checkout -b <new_branch_name>
+#### Step 2: Make your changes as per your desire and do a `git commit`
+#### Step 3: Push your changes to your fork (assuming you followed the above as it is, your fork should have a remote name called `origin`)
+        git push origin <new_branch_name>
+#### Step 4: Make a pull request from your fork ! Follow [these](https://help.github.com/articles/creating-a-pull-request-from-a-fork/) steps for making a pull request. 
+
+:tada: You have successfully made a PR. Now what ? Wait for a review. When asked to change things, kindly do so and keep all logical changes in *one single commit*. If you have a commit already and need to amend it, you will have to do `git commit --amend` and then a force push, i.e `git push -f origin <new_branch_name>`.
+
+If you faced any difficulty while following any of the steps above, please contact someone and/or suggest changes that would help others understand the above better.
