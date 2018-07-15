@@ -1,3 +1,3 @@
-Welcome to the byldWebsite wiki!
+Welcome to the byld website wiki!
 
-Current website can be viewed at : https://virresh.github.io/byldWebsite/
+Current website can be viewed at : http://iiit-delhi.github.io/byld-website
