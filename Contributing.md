@@ -19,6 +19,7 @@ YAML's syntax is designed to be human readable and editing-friendly, so in most 
 | **[site/hackathons.md](https://github.com/IIIT-Delhi/byld-website/blame/master/site/hackathons.md)** | http://byld.iiitd.edu.in/hackathons | 
 
 ### List of Members
+
 **[site/members.md](https://github.com/IIIT-Delhi/byld-website/blame/master/site/members.md)** has the data for http://byld.iiitd.edu.in/members.html . That includes members and admins.
 
 Please edit only your own entry. If you're a member but you aren't listed, mention in the PR when / how you got into Byld.
@@ -33,15 +34,23 @@ If you're a member and want to showcase your own projects, you can create your o
 Coming Soon! We're missing some features right now and we need to put some guidlines in place. You can follow the discussion which has happened on this already here: in https://github.com/IIIT-Delhi/byld-website/pull/24
 
 ## Pushing Changes
-Once you've made changes, you'd want them to get reflected !
-That's exactly why you're here for. So in order for that to happen, you need to make a [commit](https://git-scm.com/docs/git-commit) in a personal [fork](https://help.github.com/articles/fork-a-repo/) of this repository, and then make a pull request from your fork to this repository's master branch. We'll step through all this in a while, but first some **important** rules (if you didn't understand any of the above, [here](https://guides.github.com/introduction/git-handbook/) is a short git tutorial, and if still stuck, don't hesitate to ask :wink: ):  
+
+Once you've made changes, you'd want them to get reflected. That's exactly what you're here for! So in order for that to happen, you need to make a [commit](https://git-scm.com/docs/git-commit) in a personal [fork](https://help.github.com/articles/fork-a-repo/) of this repository, and then make a pull request from your fork to this repository's master branch. 
+
+**Note:** (for git newbies) If you didn't understand any of the above, [here](https://guides.github.com/introduction/git-handbook/) is a short git tutorial, and if still stuck, don't hesitate to ask :wink:. We've also provided commands to do all of this [below](#code-for-pushing-changes).
+
+### Guidelines
 
 * Please keep the changes as short as possible. This keeps the `git diff` clean and you'll get a review faster.  
 * All pull requests need to come from a separate branch. Under no circumstance shall a PR made from master branch of your fork to master branch of this repository will be merged. 
-* The pull request will be subject to the scrutiny of a continuous integration - [Travis](https://travis-ci.org/), which will build the project. Also once a pull request is made, you will see a deploy preview of your changes via [netlify](https://www.netlify.com/), link will be in the PR's status section (at the bottom in the conversation tab), to help you visualise the changed you've made.  
-* All pull requests must pass all status checks and have at-least one approving review. Only then the pull request can be merged.
+* After you submit a pull request, we've set up [Travis CI](https://travis-ci.org/) which builds the project to make sure your edits haven't broken anything. We've also set up [netlify](https://www.netlify.com/) which will provide a link to a version of the website with the changes you made. You'll find this link in the PR's status section:
+ ![image](https://user-images.githubusercontent.com/4688870/42737380-f03d9b84-888f-11e8-82f4-ecc63f4a5bb6.png)
+* We also require 1 [review](https://softwareengineering.stackexchange.com/a/255945), which means someone will have to go through the changes you made and give their comments on it - on possible enhancements or on something which might cause bugs / be an [anti-pattern](https://stackoverflow.com/a/980616/1412255) but doesn't seem obvious. If someone doesn't notice your PR within a few days, you can add a comment to your PR asking for a review.
 * Please keep the commit history clean - No merge commits, do a rebase if you have to.
-* Once all the above is satisfied, some admin will come and merge your PR. After getting merged to the master branch, you can see the changes reflected on the actual website shortly, automatically !
+* Once all the above is satisfied, some admin will come and merge your PR. We've set up a script, so that after your PR gets merged to the master branch, you can see the changes reflected on the actual website shortly, automatically!
+
+
+### Code for Pushing Changes
 
 Alright, so now let's go through a sample of git commands to make your pull request:  
 
@@ -62,6 +71,6 @@ git remote add upstream https://github.com/IIIT-Delhi/byld-website.git
         git push origin <new_branch_name>
 #### Step 4: Make a pull request from your fork ! Follow [these](https://help.github.com/articles/creating-a-pull-request-from-a-fork/) steps for making a pull request. 
 
-:tada: You have successfully made a PR. Now what ? Wait for a review. When asked to change things, kindly do so and keep all logical changes in *one single commit*. If you have a commit already and need to amend it, you will have to do `git commit --amend` and then a force push, i.e `git push -f origin <new_branch_name>`.
+:tada: You have successfully made a PR. Now what? Wait for a review. When asked to change things, kindly do so and keep all logical changes in *one single commit*. If you have a commit already and need to amend it, you will have to do `git commit --amend` and then a force push, i.e `git push -f origin <new_branch_name>`.
 
-If you faced any difficulty while following any of the steps above, please contact someone and/or suggest changes that would help others understand the above better.
+If you faced any difficulty while following any of the steps above, please contact someone and/or suggest changes to this document that would help others understand the above better.
