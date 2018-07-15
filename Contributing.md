@@ -4,7 +4,7 @@ This is a [Jekyll](https://jekyllrb.com/) website. You don't need to know about 
 
 You're most likely here to fix a spelling error, change some wrong details in the data, or add a missing entry. We've designed this website to make precisely this sort of thing very easy to do. 
 
-This is achieved by keeping the data separate from the HTML layout. So if you want to fix some data, you just need to know which file has the existing data, hit `ctrl+f` to find it and just make changes.
+This is achieved by keeping the data separate from the HTML layout. So if you want to fix some data, you just need to know which file has the existing data, hit `ctrl+f` to find it (or use [`git grep`](https://git-scm.com/book/en/v2/Git-Tools-Searching)), and just make changes.
 
 When you look at the file which has the data, you'll find that it's in a structured format. That format is YAML. 
 
