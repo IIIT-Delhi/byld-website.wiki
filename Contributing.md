@@ -1,7 +1,4 @@
-# Contributing
-
 This is a [Jekyll](https://jekyllrb.com/) website. You don't need to know about Jekyll to be able to edit the data on the website.
-
 
 ## Changing the Data
 
