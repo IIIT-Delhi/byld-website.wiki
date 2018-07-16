@@ -49,8 +49,38 @@ Once you've made changes, you'd want them to get reflected. That's exactly what 
 * Please keep the commit history clean - No merge commits, do a rebase if you have to.
 * Once all the above is satisfied, some admin will come and merge your PR. We've set up a script, so that after your PR gets merged to the master branch, you can see the changes reflected on the actual website shortly, automatically!
 
+### Repository organisation:
 
-### Code for Pushing Changes
+* The website is built with Jekyll, so most of the configuration will be found in _config.yml
+* The _includes/ folder has all html files that contain major snippets of a webpage. This is the
+  place that is meant to contain stuff that can be thought of as a pluggable piece of code that is
+  re-usable (in short, can be included somewhere).
+* The _layouts/ folder has all html files that define the layout of pages. This is the place for
+  anything that can be used on multiple pages as a base to be extended.
+* The _members/ folder has files that will render the webpage of any amibitous member. This is the
+  place if you want to claim a webpage on Byld's website and describe your journey with byld or about
+  your cool projects.
+* The assets folder has all the js, image and css files that will be used while rendering the page
+* All files at the root level - index.md, hackathons.md, etc etc are rendered as different pages
+  on the site.
+* travis.yml: This is the file that contains our build process, and should ideally be the place to look
+  at if you want to reproduce the errors on CI locally
+* netlify.toml: This file helps to build the site-previews on netlify
+
+You can also activate travis and netlify on your forks, and without any further changes, reproduce the
+build environment using these files.
+
+#### Commit message guidelines
+
+For a PR to be accepted, the commit message must describe the changes in a meaningful way
+and also ideally refer to the issue that it addresses. 
+In case it is a data update, a good commit message would look like:
+```
+members.md: Update data for <member's_first_name/github id>
+```
+
+
+### Steps for Pushing Changes
 
 Alright, so now let's go through a sample of git commands to make your pull request:  
 
