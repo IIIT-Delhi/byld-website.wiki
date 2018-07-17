@@ -51,18 +51,22 @@ Once you've made changes, you'd want them to get reflected. That's exactly what 
 
 ### Repository organisation:
 
+While going through the website source, you might notice that it is ugly. The HTML has been ported from the old website directly without cleaning up, feel free to fix it. Formatting changes are highly welcome.
+
 * The website is built with Jekyll, so most of the configuration will be found in _config.yml
-* The _includes/ folder has all html files that contain major snippets of a webpage. This is the
-  place that is meant to contain stuff that can be thought of as a pluggable piece of code that is
-  re-usable (in short, can be included somewhere).
-* The _layouts/ folder has all html files that define the layout of pages. This is the place for
+* The **_layouts/** folder has all html files that define the layout of pages. This is the place for
   anything that can be used on multiple pages as a base to be extended.
-* The _members/ folder has files that will render the webpage of any amibitous member. This is the
+  - **_layouts/home.html**  has the layout for the homepage. Various sections on the homepage have been split up into different files which are found in _includes, for managability
+  - **layouts/subpage.html** is used for all the other pages (event pages - hackathons, hacknights, tech talks, and members page). The actual HTML for each of the individual pages can be found in _includes 
+* All files at the root level - **index.md**, **hackathons.md**, etc etc are rendered as different pages
+  on the site, using the above layouts.
+* The **_includes/** folder has all html files that contain major snippets of a webpage. This is the
+  place that is meant to contain stuff that can be thought of as a pluggable piece of code that is
+  re-usable (in short, can be included somewhere).  
+* The **_members/** folder has files for member's pages (coming soon!). This is the
   place if you want to claim a webpage on Byld's website and describe your journey with byld or about
   your cool projects.
 * The assets folder has all the js, image and css files that will be used while rendering the page
-* All files at the root level - index.md, hackathons.md, etc etc are rendered as different pages
-  on the site.
 * travis.yml: This is the file that contains our build process, and should ideally be the place to look
   at if you want to reproduce the errors on CI locally
 * netlify.toml: This file helps to build the site-previews on netlify
