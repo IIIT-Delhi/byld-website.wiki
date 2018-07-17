@@ -103,4 +103,22 @@ git remote add upstream https://github.com/IIIT-Delhi/byld-website.git
 
 :tada: You have successfully made a PR. Now what? Wait for a review. When asked to change things, kindly do so and keep all logical changes in *one single commit*. If you have a commit already and need to amend it, you will have to do `git commit --amend` and then a force push, i.e `git push -f origin <new_branch_name>`.
 
+
+### Steps for updating your PR in case it is outdated  
+
+**Do Not use the update branch option provided on the GitHub UI**
+
+Assuming this repository is saved with remote name `upstream` and the fork is saved with the remote name `origin`, the command to update your PR is:
+```
+git fetch upstream
+git rebase upstream/master
+```
+Make sure to resolve any merge conflicts if any, and then use:
+```
+git push -f
+```
+(Yes, it's a force push, but being done on your branch (which is not master) after care, it should be good to go if you followed this guide. DO NOT force push on master branches unless you are sure of what you are doing)
+
+If at any point you cannot do the rebase and your change seems important, allow edits from maintainers on the PR and one of the maintainers will do the rebase for you. Please keep in mind this can take a long time, plus you don't get to learn much out of it, so it's highly recommended that you do it yourself.
+
 If you faced any difficulty while following any of the steps above, please contact someone and/or suggest changes to this document that would help others understand the above better.
