@@ -66,7 +66,7 @@ While going through the website source, you might notice that it is ugly. The HT
 * The **_members/** folder has files for member's pages (coming soon!). This is the
   place if you want to claim a webpage on Byld's website and describe your journey with byld or about
   your cool projects.
-* The assets folder has all the js, image and css files that will be used while rendering the page
+* The **site/assets/** folder has all the js, image and css files that will be used while rendering the page
 * travis.yml: This is the file that contains our build process, and should ideally be the place to look
   at if you want to reproduce the errors on CI locally
 * netlify.toml: This file helps to build the site-previews on netlify
