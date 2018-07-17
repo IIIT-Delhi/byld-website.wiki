@@ -54,13 +54,13 @@ Once you've made changes, you'd want them to get reflected. That's exactly what 
 While going through the website source, you might notice that it is ugly. The HTML has been ported from the old website directly without cleaning up, feel free to fix it. Formatting changes are highly welcome.
 
 * The website is built with Jekyll, so most of the configuration will be found in _config.yml
-* The **_layouts/** folder has all html files that define the layout of pages. This is the place for
+* The **site/_layouts/** folder has all html files that define the layout of pages. This is the place for
   anything that can be used on multiple pages as a base to be extended.
-  - **_layouts/home.html**  has the layout for the homepage. Various sections on the homepage have been split up into different files which are found in _includes, for managability
-  - **layouts/subpage.html** is used for all the other pages (event pages - hackathons, hacknights, tech talks, and members page). The actual HTML for each of the individual pages can be found in _includes 
-* All files at the root level - **index.md**, **hackathons.md**, etc etc are rendered as different pages
+  - **site/_layouts/home.html**  has the layout for the homepage. Various sections on the homepage have been split up into different files which are found in _includes, for managability
+  - **site/_layouts/subpage.html** is used for all the other pages (event pages - hackathons, hacknights, tech talks, and members page). The actual HTML for each of the individual pages can be found in _includes 
+* All files at the root level in `site/` - **index.md**, **hackathons.md**, etc etc are rendered as different pages
   on the site, using the above layouts.
-* The **_includes/** folder has all html files that contain major snippets of a webpage. This is the
+* The **site/_includes/** folder has all html files that contain major snippets of a webpage. This is the
   place that is meant to contain stuff that can be thought of as a pluggable piece of code that is
   re-usable (in short, can be included somewhere).  
 * The **_members/** folder has files for member's pages (coming soon!). This is the
