@@ -1,4 +1,20 @@
+## Introduction 
+
 This is a [Jekyll](https://jekyllrb.com/) website. You don't need to know about Jekyll to be able to edit the data on the website.
+
+## Table of Contents
+
+* [Changing the Data](#changing-the-data)
+  * [Events: Hackathons, Hackeves, and Techtalks](#events-hackathons-hackeves-and-techtalks)
+  * [List of Members](#list-of-members)
+  * [Byld Projects on The Homepage](#byld-projects-on-the-homepage)
+  * [Making Your own Member Page](#making-your-own-member-page)
+* [Repository organisation](#repository-organisation)
+* [Pushing Changes](#pushing-changes)
+  * [Guidelines](#guidelines)
+  * [Commit message guidelines](#commit-message-guidelines)
+  * [Steps for Pushing Changes](#steps-for-pushing-changes)
+  * [Steps for updating your PR in case it is outdated](#steps-for-updating-your-pr-in-case-it-is-outdated)
 
 ## Changing the Data
 
