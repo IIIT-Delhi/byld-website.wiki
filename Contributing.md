@@ -100,7 +100,7 @@ git remote add upstream https://github.com/IIIT-Delhi/byld-website.git
         git checkout master && git pull upstream master --rebase
 #####    Checkout a new branch for your changes  
         git checkout -b <new_branch_name>
-#### Step 2: Make your changes as per your desire and do a `git commit`
+#### Step 2: Make your changes as per your desire and do a `git commit`. Follow the [commit message guidelines](#commit-message-guidelines)
 #### Step 3: Push your changes to your fork (assuming you followed the above as it is, your fork should have a remote name called `origin`)
         git push origin <new_branch_name>
 #### Step 4: Make a pull request from your fork ! Follow [these](https://help.github.com/articles/creating-a-pull-request-from-a-fork/) steps for making a pull request. 
