@@ -33,7 +33,7 @@ If you're a member and want to showcase your own projects, you can create your o
 
 Coming Soon! We're missing some features right now and we need to put some guidlines in place. You can follow the discussion which has happened on this already here: in https://github.com/IIIT-Delhi/byld-website/pull/24
 
-### Repository organisation
+## Repository organisation
 
 While going through the website source, you might notice that it is ugly. The HTML has been ported from the old website directly without cleaning up, feel free to fix it. Formatting changes are highly welcome.
 
