@@ -18,6 +18,21 @@ YAML's syntax is designed to be human readable and editing-friendly, so in most 
 | **[site/hacknights.md](https://github.com/IIIT-Delhi/byld-website/blame/master/site/hacknights.md)** | http://byld.iiitd.edu.in/hacknights | 
 | **[site/hackathons.md](https://github.com/IIIT-Delhi/byld-website/blame/master/site/hackathons.md)** | http://byld.iiitd.edu.in/hackathons | 
 
+### List of Members
+
+**[site/members.md](https://github.com/IIIT-Delhi/byld-website/blame/master/site/members.md)** has the data for http://byld.iiitd.edu.in/members.html . That includes members and admins.
+
+Please edit only your own entry. If you're a member but you aren't listed, mention in the PR when / how you got into Byld.
+
+### Byld Projects on The Homepage
+**[site/index.md](http://byld.iiitd.edu.in/#projects)** lists Byld projects.
+
+If you're a member and want to showcase your own projects, you can create your own page with your own custom URL! See http://byld.iiitd.edu.in/members/bob for an example.
+
+### Making Your own Member Page
+
+Coming Soon! We're missing some features right now and we need to put some guidlines in place. You can follow the discussion which has happened on this already here: in https://github.com/IIIT-Delhi/byld-website/pull/24
+
 ### Repository organisation
 
 While going through the website source, you might notice that it is ugly. The HTML has been ported from the old website directly without cleaning up, feel free to fix it. Formatting changes are highly welcome.
@@ -42,21 +57,6 @@ While going through the website source, you might notice that it is ugly. The HT
 
 You can also activate travis and netlify on your forks, and without any further changes, reproduce the
 build environment using these files.
-
-### List of Members
-
-**[site/members.md](https://github.com/IIIT-Delhi/byld-website/blame/master/site/members.md)** has the data for http://byld.iiitd.edu.in/members.html . That includes members and admins.
-
-Please edit only your own entry. If you're a member but you aren't listed, mention in the PR when / how you got into Byld.
-
-### Byld Projects on The Homepage
-**[site/index.md](http://byld.iiitd.edu.in/#projects)** lists Byld projects.
-
-If you're a member and want to showcase your own projects, you can create your own page with your own custom URL! See http://byld.iiitd.edu.in/members/bob for an example.
-
-### Making Your own Member Page
-
-Coming Soon! We're missing some features right now and we need to put some guidlines in place. You can follow the discussion which has happened on this already here: in https://github.com/IIIT-Delhi/byld-website/pull/24
 
 ## Pushing Changes
 
