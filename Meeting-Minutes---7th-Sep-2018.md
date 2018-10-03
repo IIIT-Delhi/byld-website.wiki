@@ -11,7 +11,9 @@ We want to make teams from Byld and send people for external hackathons. Teams w
 ### Membership Continuation Criteria
 
 - Projects: TBD. Includes winter of code mentors, Byld Internships, Contribution to HackTogether projects
-- Participating in a Contest: 2 points 
+- Participating in internal Hackathons: 4 points for presented projects
+- Mentoring in internal Hackathons: 2 points with feedback from the teams you were mentoring
+- Participating in a Contest: 2 points
 - Volunteering for an event: 1 points
 - Organizing any Talks (as a speaker) / contest: 4 points
 - TechBlog participation: 2 points for selected entries, 1 point for submitting an entry
