@@ -22,7 +22,7 @@ TODOs
 ### Teams for External Hacks
 We want to make teams from Byld and send people for external hackathons. Teams with >= 50% Byld members will get some travel reimbursement from the institute for the hackathons we float and teams we select
  - [ ] Need 1: Someone to keep track of upcoming hackathons and post form on the group
- - [ ] Need 2: Talk to the institute for budget allotment
+ - [ ] Need 2: Talk to the institute for budget allotment. Suryatej is on this.
 
 ### Byld Incentives
 - Travel reimbursement from hacks
