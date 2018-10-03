@@ -16,7 +16,7 @@ We encourage you to participate in any events in any capacity you like.
 - **Participating in external Hackathons:** _TBD. See "Teams for External Hacks" below_
 
 TODOs
-- [x] Managing points: The Byld Admin in-charge of the event will approve PRs adding your names under the [Byld Sessions](https://github.com/IIIT-Delhi/Byld-Sessions) repo of the session
+- [x] Managing points: The Byld Admin in-charge of the event will approve PRs adding your names under the [Byld Sessions](https://github.com/IIIT-Delhi/Byld-Sessions) files of the session
 - [ ] Making it easy to calculate points
 
 ### Teams for External Hacks
