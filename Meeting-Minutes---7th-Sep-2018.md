@@ -1,14 +1,23 @@
 ### Membership Criteria
 
-To continue your membership in Byld, we expect members to be active in Byld events. This could be in form of participating in the events, organizing, mentoring, volunteering, or contributing to projects. 
+For Byld to be an active community, we expect members to actively participate in Byld events. This could be in form of participating in the events, organizing, mentoring, volunteering, or contributing to projects.
 
-- Participating in internal Hackathons: _4 points for presented projects_
-- Mentoring in internal Hackathons: _2 points with feedback from the teams you were mentoring_
-- Participating in a Contest: _2 points_
-- Volunteering for an event: _1 points_
-- Organizing any Talks (as a speaker) / contest: _4 points_
-- TechBlog participation: _2 points for selected entries, 1 point for submitting an entry_
-- Projects: _TBD. Includes winter of code mentors, Byld Internships, Contribution to HackTogether projects_
+To improve transparency in what's expected, we've come up with a rough points criteria which we'll take these into consideration at the end of the year when deciding which members are removed. The minimum points may range from 8-12 (for a year).
+
+We encourage you to participate in any events in any capacity you like.
+
+- **Participating in internal Hackathons:** _4 points for presented projects_
+- **Mentoring in internal Hackathons:** _2 points with feedback from the teams you were mentoring_
+- **Participating in a Contest:** _2 points. Includes Darwin Dev, Scripting/Automation Challenges we may have. Doesn't include hacktivity._
+- **Volunteering for an event:** _1 points_
+- **Organizing any Talks (as a speaker) / contest:** _4 points_
+- **TechBlog participation:** _2 points for selected entries, 1 point for submitting an entry_
+- **Projects:** _TBD. Includes winter of code mentors, Byld Internships, Contribution to HackTogether projects_
+- **Participating in external Hackathons:** _TBD. See "Teams for External Hacks" below_
+
+TODOs
+- [x] Managing points: The Byld Admin in-charge of the event will approve PRs adding your names under the 
+- [ ] Making it easy to calculate points
 
 ### Teams for External Hacks
 We want to make teams from Byld and send people for external hackathons. Teams with >= 50% Byld members will get some travel reimbursement from the institute for the hackathons we float and teams we select
@@ -19,3 +28,4 @@ We want to make teams from Byld and send people for external hackathons. Teams w
 - Travel reimbursement from hacks
 - VMs 
 - Hardware to carry to external hacks
+- Byld Internships
