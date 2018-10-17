@@ -83,7 +83,7 @@ Once you've made changes, you'd want them to get reflected. That's exactly what 
 ### Guidelines
 
 * Please keep the changes as short as possible. This keeps the `git diff` clean and you'll get a review faster.  
-* All pull requests need to come from a separate branch. Under no circumstance shall a PR made from master branch of your fork to master branch of this repository will be merged. 
+* Please make another branch in your fork for changes. Do not send a PR from your master branch. It's a protected branch and causes [problems](https://github.com/IIIT-Delhi/byld-website/pull/58#issuecomment-406506185) while merging. 
 * After you submit a pull request, we've set up [Travis CI](https://travis-ci.org/) which builds the project to make sure your edits haven't broken anything. We've also set up [netlify](https://www.netlify.com/) which will provide a link to a version of the website with the changes you made. You'll find this link in the PR's status section:
  ![image](https://user-images.githubusercontent.com/4688870/42737380-f03d9b84-888f-11e8-82f4-ecc63f4a5bb6.png)
 * We also require 1 [review](https://softwareengineering.stackexchange.com/a/255945), which means someone will have to go through the changes you made and give their comments on it - on possible enhancements or on something which might cause bugs / be an [anti-pattern](https://stackoverflow.com/a/980616/1412255) but doesn't seem obvious. If someone doesn't notice your PR within a few days, you can add a comment to your PR asking for a review.
