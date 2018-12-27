@@ -21,3 +21,7 @@ End of the (academic) year celebration of any and all projects done by Byld memb
 ## IIIT-D Winter of Code (Proposed Event)
 
 It's meant to be a dry-run of the (G|RG|.*)SoC process. If you're interested in making this happen, fill out the [interest form](https://goo.gl/forms/OGy0ngZusfFTkLxt2).
+
+#### Institute Portal Projects
+
+If you want to work on an institute portal - you're out of luck. Insititute doesn't solicit around-the-year services for working on projects. When they need a feature, or maintenance / bugfixes -- they contact us and we float out a form. So be on lookout for such a form.
