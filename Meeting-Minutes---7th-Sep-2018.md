@@ -7,7 +7,7 @@ To improve transparency in what's expected, we've come up with a rough points cr
 We encourage you to participate in any events in any capacity you like.
 
 - **Participating in internal Hackathons:** _4 points for presented projects_
-- **Mentoring in internal Hackathons:** _2 points with feedback from the teams you were mentoring_
+- **Mentoring in internal Hackathons:** _2 points_
 - **Participating in a Contest:** _2 points. Includes Darwin Dev, Scripting/Automation Challenges we may have. Doesn't include hacktivity._
 - **Volunteering for an event:** _1 points_
 - **Organizing any Talks (as a speaker) / contest:** _4 points_
