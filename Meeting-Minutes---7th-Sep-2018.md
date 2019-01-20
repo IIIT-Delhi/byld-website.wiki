@@ -14,7 +14,7 @@ We encourage you to participate in any events in any capacity you like.
 - **TechBlog participation:** _2 points for selected entries, 1 point for submitting an entry_
 - **Projects:** _TBD. Includes winter of code mentors, Byld Internships, Contribution to HackTogether projects_
 - **Participating in external Hackathons:** _TBD. See "Teams for External Hacks" below_
-- **Hosting a Hackathon for Byld:** Byldathons, HackIIITD, and any external hackathons Byld hosts or helps host.
+- **Hosting a Hackathon for Byld:** 4 points for OT/OC members, 1 for volunteers. Byldathons, HackIIITD, and any external hackathons Byld hosts or helps host.
 
 TODOs
 - [x] Managing points: The Byld Admin in-charge of the event will approve PRs adding your names under the [Byld Sessions](https://github.com/IIIT-Delhi/Byld-Sessions) files of the session
