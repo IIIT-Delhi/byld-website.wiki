@@ -43,11 +43,11 @@ Please edit only your own entry. If you're a member but you aren't listed, menti
 ### Byld Projects on The Homepage
 **[site/index.md](http://byld.iiitd.edu.in/#projects)** lists Byld projects.
 
-If you're a member and want to showcase your own projects, you can create your own page with your own custom URL! See http://byld.iiitd.edu.in/members/bob for an example.
+If you're a member and want to showcase your own projects, you can create your own page with your own custom URL! See http://byld.iiitd.edu.in/members/bob.html for an example.
 
 ### Making Your own Member Page
 
-Coming Soon! We're missing some features right now and we need to put some guidlines in place. You can follow the discussion which has happened on this already here: in https://github.com/IIIT-Delhi/byld-website/pull/24
+Coming Soon! We're missing some features right now and we need to put some guidelines in place. You can follow the discussion which has happened on this already here: in https://github.com/IIIT-Delhi/byld-website/pull/24
 
 ## Repository organisation
 
@@ -56,7 +56,7 @@ While going through the website source, you might notice that it is ugly. The HT
 * The website is built with Jekyll, so most of the configuration will be found in _config.yml
 * The **site/_layouts/** folder has all html files that define the layout of pages. This is the place for
   anything that can be used on multiple pages as a base to be extended.
-  - **site/_layouts/home.html**  has the layout for the homepage. Various sections on the homepage have been split up into different files which are found in _includes, for managability
+  - **site/_layouts/home.html**  has the layout for the homepage. Various sections on the homepage have been split up into different files which are found in _includes, for manageability
   - **site/_layouts/subpage.html** is used for all the other pages (event pages - hackathons, hacknights, tech talks, and members page). The actual HTML for each of the individual pages can be found in _includes 
 * All files at the root level in `site/` - **index.md**, **hackathons.md**, etc etc are rendered as different pages
   on the site, using the above layouts.
